@@ -2,7 +2,7 @@
 {
   "manifest_version": 3,
   "name": "External File Warning",
-  "version": "1.1",
+  "version": "1.2",
   "description": "Warns users when interacting with externally owned files or forms.",
   "update_url": "https://kbbush.github.io/ExternalGoogleFileWarningTest/update.xml",
   "permissions": [
