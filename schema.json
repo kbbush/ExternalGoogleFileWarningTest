@@ -1,0 +1,15 @@
+{
+  "type": "object",
+  "properties": {
+    "externalFileWarning": {
+      "title": "External File Warning Message",
+      "description": "Custom warning shown when an externally owned file is detected. Leave blank to use the default message.",
+      "type": "string"
+    },
+    "formWarningMessage": {
+      "title": "Google Forms Warning Message",
+      "description": "Custom warning shown on Google Forms. Include {details} where the extracted form footer sentence should appear.",
+      "type": "string"
+    }
+  }
+}
